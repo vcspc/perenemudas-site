@@ -1,33 +1,219 @@
 <!doctype html>
-<html lang="pt-BR" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Perene Produção de Mudas — Seu plantio começa aqui</title>
-    <meta
-      name="description"
-      content="Viveiro especializado na produção e comercialização de mudas frutíferas de açaí e cacau e espécies florestais nativas no Pará e Amapá."
-    />
-    <meta property="og:title" content="Perene Produção de Mudas — Seu plantio começa aqui" />
-    <meta
-      property="og:description"
-      content="Viveiro especializado na produção e comercialização de mudas frutíferas de açaí e cacau e espécies florestais nativas no Pará e Amapá."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=PT+Sans:wght@400;700&family=Spline+Sans+Mono:wght@500&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
-      rel="stylesheet"
-    />
-  </head>
-  <body class="bg-surface text-on-surface font-body antialiased selection:bg-verde-lima selection:text-on-verde-lima">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#053830">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Conheça a Perene, viveiro de mudas de açaí, cacau e espécies nativas com assistência técnica e entrega agendada no Pará.">
+  <title>Perene Produção de Mudas | Seu plantio começa aqui</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/hero.webp" as="image" media="(width > 600px)">
+  <link rel="preload" href="assets/hero-mobile.webp" as="image" media="(width <= 600px)">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20.5 3.5c1.1 7.2-2.1 14.4-8.5 14.4a6.1 6.1 0 0 1-6-6c0-6.2 7.2-9.1 14.5-8.4ZM3.5 21 15 9.5"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-8m0 2C5 15 3 11 3 7c5 0 9 1.5 9 8Zm0-2c0-6 4-9 9-9 0 5-3 9-9 9ZM8.5 21h7"/></symbol>
+    <symbol id="i-trees" viewBox="0 0 24 24"><path d="M9 3 4 10h2.5L3 15h12l-3.5-5H14L9 3Zm0 12v5m7-11 2-3 4 6h-2l2.5 4h-5.2m.7 0v4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.4 8.4 0 0 1-4.3-1.2L3 20l1.1-4.8A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 9.5h7m-7 4h5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 10.5-7 10.5S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+      <div class="wrap header-row">
+        <a class="wordmark" href="#inicio" aria-label="Perene Produção de Mudas, início">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-type">perene<small>PRODUÇÃO DE MUDAS</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navegacao" aria-label="Abrir menu">
+          <svg class="icon menu-open"><use href="#i-menu"/></svg>
+          <svg class="icon menu-close"><use href="#i-close"/></svg>
+        </button>
+        <nav class="main-nav" id="navegacao" aria-label="Menu principal">
+          <a href="#inicio" data-section="inicio" aria-current="location">Início</a>
+          <a href="#sobre" data-section="sobre">A Perene</a>
+          <a href="#mudas" data-section="mudas">Mudas</a>
+          <a href="#assistencia" data-section="assistencia">Assistência</a>
+          <a href="#blog" data-section="blog">Blog</a>
+          <a href="#contato" data-section="contato">Contato</a>
+        </nav>
+        <a class="button button-lime header-cta" href="https://wa.me/5591991764495?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20as%20mudas%20da%20Perene." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Perene"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> WhatsApp</a>
+      </div>
+  </header>
+  <main id="conteudo">
+    <div class="opening" id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">Seu plantio<br><em>começa aqui.</em></h1>
+          <p>Mudas de açaí, cacau e espécies nativas de alta qualidade genética, com orientação técnica para quem planta na Amazônia.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#mudas"><svg class="icon"><use href="#i-sprout"/></svg> Conheça nossas mudas</a>
+            <a class="button button-outline" href="#contato">Fale com a Perene</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+  <nav class="species-strip" aria-label="Explore os produtos e serviços">
+    <div class="wrap strip-inner">
+      <a href="#acai"><svg class="icon"><use href="#i-sprout"/></svg> Mudas de açaí</a>
+      <a href="#cacau"><svg class="icon"><use href="#i-leaf"/></svg> Mudas de cacau</a>
+      <a href="#nativas"><svg class="icon"><use href="#i-trees"/></svg> Espécies nativas</a>
+      <a href="#assistencia"><svg class="icon"><use href="#i-chat"/></svg> Assistência técnica</a>
+    </div>
+  </nav>
+  <div class="page-body">
+    <section class="about section" id="sobre" aria-labelledby="sobre-title">
+      <div class="wrap">
+        <div class="about-layout">
+          <figure class="about-figure">
+            <img src="assets/viveiro.webp" width="1200" height="900" alt="Fileiras de mudas cultivadas sob a tela de sombreamento de um viveiro" loading="lazy">
+            <figcaption class="coverage"><svg class="icon"><use href="#i-pin"/></svg><span><strong>Mais de 20 municípios</strong><small>Atuação no Pará, em expansão para o Amapá</small></span></figcaption>
+          </figure>
+          <div class="about-copy">
+            <h2 id="sobre-title">Da semente ao seu plantio.</h2>
+            <p>A Perene é um viveiro especializado em mudas frutíferas e espécies florestais nativas. Unimos experiência no berçário e atendimento próximo para ajudar produtores rurais e projetos agroflorestais a prosperar.</p>
+            <dl class="purpose">
+              <div><dt>Missão</dt><dd>Converter sementes em mudas para promover prosperidade e desenvolvimento sustentável.</dd></div>
+              <div><dt>Visão</dt><dd>Produzir mudas de alta qualidade, oferecendo uma experiência única aos clientes.</dd></div>
+              <div><dt>Valores</dt><dd>Inovação, responsabilidade, crescimento e evolução conjunta.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="catalog section" id="mudas" aria-labelledby="mudas-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="mudas-title">Nossas mudas</h2>
+          <p>Frutíferas para produção e espécies nativas para projetos agroflorestais e de restauração.</p>
+        </div>
+        <div class="catalog-grid">
+          <article class="plant-card" id="acai">
+            <img src="assets/acai.webp" width="750" height="500" alt="Mudas jovens de açaí com folhas alongadas" loading="lazy">
+            <div class="plant-info">
+              <h3>Mudas de açaí</h3>
+              <p>Mudas selecionadas para produtores que desejam implantar ou ampliar seu açaizal.</p>
+              <a class="text-link" href="https://wa.me/5591991764495?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20mudas%20de%20a%C3%A7a%C3%AD." target="_blank" rel="noopener noreferrer" aria-label="Consultar mudas de açaí pelo WhatsApp">Consultar disponibilidade</a>
+            </div>
+          </article>
+          <article class="plant-card" id="cacau">
+            <img src="assets/cacau.webp" width="750" height="500" alt="Mudas de cacau com folhas jovens verdes e acobreadas" loading="lazy">
+            <div class="plant-info">
+              <h3>Mudas de cacau</h3>
+              <p>Mudas para novos plantios e consórcios agroflorestais, com orientação para o manejo inicial.</p>
+              <a class="text-link" href="https://wa.me/5591991764495?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20mudas%20de%20cacau." target="_blank" rel="noopener noreferrer" aria-label="Consultar mudas de cacau pelo WhatsApp">Consultar disponibilidade</a>
+            </div>
+          </article>
+          <article class="plant-card" id="nativas">
+            <img src="assets/nativas.webp" width="750" height="500" alt="Mudas de árvores nativas com folhas de diferentes formas e tamanhos" loading="lazy">
+            <div class="plant-info">
+              <h3>Espécies nativas</h3>
+              <p>Mudas florestais para projetos de restauração, diversificação da propriedade e plantios consorciados.</p>
+              <a class="text-link" href="https://wa.me/5591991764495?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20as%20esp%C3%A9cies%20nativas%20dispon%C3%ADveis." target="_blank" rel="noopener noreferrer" aria-label="Consultar espécies nativas pelo WhatsApp">Consultar disponibilidade</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="support section" id="assistencia" aria-labelledby="assistencia-title">
+      <div class="wrap support-layout">
+        <div class="support-copy">
+          <h2 id="assistencia-title">Do berçário ao campo, conte com a gente.</h2>
+          <p>A equipe da Perene acompanha o produtor na escolha das mudas, no planejamento do plantio e na organização da entrega.</p>
+          <ul class="service-list">
+            <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Qualidade genética</strong><small>Mudas selecionadas e cultivadas em berçário.</small></span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Orientação técnica</strong><small>Apoio com espaçamento e consórcios agroflorestais.</small></span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Entrega agendada</strong><small>Recebimento combinado com o produtor.</small></span></li>
+          </ul>
+          <a class="button button-lime" href="#contato">Converse com nossa equipe</a>
+        </div>
+        <figure class="team-figure">
+          <img src="assets/equipe.webp" width="720" height="565" alt="Equipe da Perene reunida entre fileiras de mudas no viveiro" loading="lazy">
+          <figcaption>Equipe Perene no viveiro</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="blog section" id="blog" aria-labelledby="blog-title">
+      <div class="wrap">
+        <div class="section-heading blog-heading">
+          <div>
+            <h2 id="blog-title">Blog da Perene</h2>
+            <p>Orientações para planejar e cuidar do seu plantio.</p>
+          </div>
+          <div class="blog-filters" hidden role="group" aria-label="Filtrar artigos por tema">
+            <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button type="button" data-filter="plantio" aria-pressed="false">Plantio</button>
+            <button type="button" data-filter="agrofloresta" aria-pressed="false">Agrofloresta</button>
+            <button type="button" data-filter="manejo" aria-pressed="false">Manejo</button>
+          </div>
+        </div>
+        <p class="sr-only" id="filter-status" aria-live="polite"></p>
+        <div class="blog-grid">
+          <article class="post-card" data-category="plantio">
+            <a href="blog/planejar-plantio-de-acai.html" aria-labelledby="post-acai">
+              <img src="assets/plantio.webp" width="750" height="500" alt="Mudas de açaí organizadas no viveiro" loading="lazy">
+              <div class="post-info">
+                <h3 id="post-acai">O que considerar antes de plantar açaí</h3>
+                <p class="post-meta"><span>Plantio</span><span>2 min de leitura</span></p>
+                <p class="post-excerpt">Da leitura da área ao recebimento das mudas, veja o que organizar para começar.</p>
+                <span class="text-link">Ler artigo</span>
+              </div>
+            </a>
+          </article>
+          <article class="post-card" data-category="agrofloresta">
+            <a href="blog/cacau-em-agrofloresta.html" aria-labelledby="post-cacau">
+              <img src="assets/agrofloresta.webp" width="750" height="500" alt="Cacaueiros jovens sob árvores de sombra em um sistema agroflorestal" loading="lazy">
+              <div class="post-info">
+                <h3 id="post-cacau">Como planejar o cacau em agrofloresta</h3>
+                <p class="post-meta"><span>Agrofloresta</span><span>2 min de leitura</span></p>
+                <p class="post-excerpt">Entenda o papel da sombra e os pontos a observar ao combinar espécies.</p>
+                <span class="text-link">Ler artigo</span>
+              </div>
+            </a>
+          </article>
+          <article class="post-card" data-category="manejo">
+            <a href="blog/recebimento-das-mudas.html" aria-labelledby="post-manejo">
+              <img src="assets/manejo.webp" width="750" height="500" alt="Mãos segurando uma muda em saco de cultivo" loading="lazy">
+              <div class="post-info">
+                <h3 id="post-manejo">Como receber e cuidar das mudas antes do plantio</h3>
+                <p class="post-meta"><span>Manejo</span><span>2 min de leitura</span></p>
+                <p class="post-excerpt">Prepare o local de chegada e cuide das plantas até o dia de ir a campo.</p>
+                <span class="text-link">Ler artigo</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contato" aria-labelledby="contato-title">
+      <div class="wrap contact-layout">
+        <div>
+          <h2 id="contato-title">Vamos planejar seu plantio?</h2>
+          <p>Conte para a gente quais mudas você procura e em qual município pretende plantar.</p>
+        </div>
+        <a class="button button-dark" href="https://wa.me/5591991764495?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20meu%20plantio." target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-chat"/></svg> Chamar no WhatsApp</a>
+      </div>
+    </section>
+  </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a class="wordmark" href="#inicio" aria-label="Perene Produção de Mudas, início">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-type">perene<small>PRODUÇÃO DE MUDAS</small></span>
+      </a>
+      <a class="footer-social" href="https://www.instagram.com/perenepdmudas/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-instagram"/></svg> @perenepdmudas</a>
+    </div>
+    <div class="wrap footer-note"><p>Demonstração institucional · Imagens ilustrativas geradas por IA e foto da equipe do acervo da Perene.</p></div>
+  </footer>
+</body>
 </html>

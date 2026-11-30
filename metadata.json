@@ -1,8 +1,0 @@
-{
-  "name": "Perene Produção de Mudas",
-  "description": "Viveiro especializado na produção e comercialização de mudas frutíferas de açaí e cacau e espécies florestais nativas no Pará e Amapá.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}

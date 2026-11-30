@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-HTML, CSS e JavaScript estáticos. Escolha de implementação para uma demonstração que abre diretamente no navegador.
+Next.js com App Router e TypeScript. A página institucional e os artigos do blog são pré-renderizados na build. O servidor do Next.js mantém os redirecionamentos dos endereços anteriores.
 
 ## Público
 

@@ -1,14 +1,20 @@
 # Perene Produção de Mudas
 
-Demonstração do site institucional da Perene, com catálogo de mudas, assistência técnica, contato por WhatsApp e três artigos no blog.
+Site institucional e blog da Perene, migrados para Next.js com App Router e TypeScript. As páginas são pré-renderizadas durante a build. As imagens e fontes ficam em `public/assets/`.
 
-## Como abrir
+## Desenvolvimento
 
-Abra `index.html` no navegador. As fontes, as imagens e os artigos acompanham a demonstração. Os links de contato e leitura complementar precisam de internet.
+Com Node.js 20.9 ou superior, execute na pasta do projeto.
 
-## Arquivos
+```sh
+npm ci
+npm run dev
+```
 
-- `index.html` contém a página inicial e o catálogo.
-- `blog/` contém as páginas dos artigos.
-- `styles.css` e `site.js` definem o visual, o menu e os filtros.
-- `DESIGN.md` documenta a identidade visual. `PRODUCT.md` registra o escopo.
+Abra [o site local](http://localhost:3000). Use `npm run build` e, em seguida, `npm start` para rodar a build de produção.
+
+## Conteúdo
+
+- `app/page.tsx` contém a página institucional.
+- `lib/posts.ts` reúne o conteúdo do blog. A rota `app/blog/[slug]/page.tsx` gera as páginas dos artigos.
+- `app/globals.css` contém os estilos compartilhados.

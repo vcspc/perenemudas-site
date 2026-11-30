@@ -1,13 +1,13 @@
 @font-face {
   font-family: Manrope;
-  src: url("assets/manrope.woff2") format("woff2");
+  src: url("/assets/manrope.woff2") format("woff2");
   font-weight: 400 800;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Source Sans 3";
-  src: url("assets/source-sans.woff2") format("woff2");
+  src: url("/assets/source-sans.woff2") format("woff2");
   font-weight: 400 700;
   font-display: swap;
 }
@@ -105,8 +105,8 @@ h3 { font-size: clamp(1.25rem, 2.1vw, 1.55rem); line-height: 1.25; letter-spacin
   width: 42px;
   height: 41px;
   background: radial-gradient(circle at 39.4% 12.6%, var(--amber) 2.7px, transparent 3.7px), var(--lime-light);
-  -webkit-mask: url("assets/marca.png") center / contain no-repeat;
-  mask: url("assets/marca.png") center / contain no-repeat;
+  -webkit-mask: url("/assets/marca.png") center / contain no-repeat;
+  mask: url("/assets/marca.png") center / contain no-repeat;
 }
 .brand-type { display: block; margin-top: -.15em; font: 500 2rem/.96 var(--display); letter-spacing: -.04em; }
 .brand-type small { display: block; margin-top: .42em; font: 700 .6875rem/1 var(--body); letter-spacing: .07em; }
@@ -129,7 +129,7 @@ h3 { font-size: clamp(1.25rem, 2.1vw, 1.55rem); line-height: 1.25; letter-spacin
 .menu-toggle { display: none; }
 .opening {
   color: var(--white);
-  background: var(--deep) url("assets/hero.webp") 57% 25% / cover no-repeat;
+  background: var(--deep) url("/assets/hero.webp") 57% 25% / cover no-repeat;
 }
 .hero {
   position: relative;
@@ -323,7 +323,7 @@ h3 { font-size: clamp(1.25rem, 2.1vw, 1.55rem); line-height: 1.25; letter-spacin
   .hero p { margin-top: 1rem; }
   .hero-actions { gap: 8px; margin-top: 1.3rem; }
   .hero-actions .button { min-height: 46px; padding-inline: .62rem; font-size: .93rem; }
-  .opening { background-image: url("assets/hero-mobile.webp"); background-size: auto 74%; background-position: 77% top; }
+  .opening { background-image: url("/assets/hero-mobile.webp"); background-size: auto 74%; background-position: 77% top; }
   .strip-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
   .strip-inner a { justify-content: start; min-height: 53px; padding-inline: max(16px, 6vw) .35rem; gap: .4rem; }
   .strip-inner a:nth-child(3) { border-left: none; }
@@ -343,6 +343,15 @@ h3 { font-size: clamp(1.25rem, 2.1vw, 1.55rem); line-height: 1.25; letter-spacin
 
 @media (max-width: 355px) {
   .blog-filters { display: grid; grid-template-columns: 1fr 1fr; }
+}
+
+@media (scripting: none) {
+  .blog-filters { display: none; }
+}
+
+@media (max-width: 790px) and (scripting: none) {
+  .nav-ready .menu-toggle { display: none; }
+  .nav-ready .main-nav { position: static; display: flex; padding: 0; background: transparent; }
 }
 
 @media (prefers-reduced-motion: reduce) {

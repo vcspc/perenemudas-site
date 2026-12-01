@@ -100,16 +100,8 @@ h3 { font-size: clamp(1.25rem, 2.1vw, 1.55rem); line-height: 1.25; letter-spacin
   border-bottom: 1px solid #e0f1e126;
 }
 .header-row { min-height: var(--header-height); display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; }
-.wordmark { display: inline-flex; align-items: center; gap: .45rem; flex: none; color: var(--white); text-decoration: none; }
-.brand-mark {
-  width: 42px;
-  height: 41px;
-  background: radial-gradient(circle at 39.4% 12.6%, var(--amber) 2.7px, transparent 3.7px), var(--lime-light);
-  -webkit-mask: url("/assets/marca.png") center / contain no-repeat;
-  mask: url("/assets/marca.png") center / contain no-repeat;
-}
-.brand-type { display: block; margin-top: -.15em; font: 500 2rem/.96 var(--display); letter-spacing: -.04em; }
-.brand-type small { display: block; margin-top: .42em; font: 700 .6875rem/1 var(--body); letter-spacing: .07em; }
+.wordmark { display: inline-flex; align-items: center; flex: none; text-decoration: none; }
+.wordmark > img { width: 176px; height: auto; }
 .main-nav { display: flex; gap: clamp(14px, 2.4vw, 32px); }
 .main-nav a {
   position: relative;
@@ -268,6 +260,7 @@ h3 { font-size: clamp(1.25rem, 2.1vw, 1.55rem); line-height: 1.25; letter-spacin
 .article-next p { margin: 0 0 .8rem; }
 
 @media (max-width: 940px) {
+  .wordmark > img { width: 152px; }
   .wrap { width: calc(100% - 64px); }
   .main-nav { gap: .95rem; }
   .header-row { gap: .85rem; }
@@ -280,8 +273,6 @@ h3 { font-size: clamp(1.25rem, 2.1vw, 1.55rem); line-height: 1.25; letter-spacin
   .site-header { background: #062820d9; }
   .header-row { flex-wrap: wrap; }
   .site-header .header-row { column-gap: .625rem; }
-  .site-header .brand-type { font-size: 1.7rem; }
-  .site-header .brand-mark { width: 36px; height: 35px; }
   .header-cta { margin-left: auto; padding-inline: .7rem; font-size: .93rem; }
   .nav-ready .menu-toggle { display: grid; place-items: center; order: 3; width: 44px; height: 44px; border: 1px solid #dfe9de65; border-radius: 5px; background: transparent; color: var(--white); }
   .menu-toggle .icon { width: 23px; height: 23px; }

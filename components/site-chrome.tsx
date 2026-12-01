@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Icon } from "@/components/icons";
@@ -5,12 +6,7 @@ import { SiteNavigation } from "@/components/site-navigation";
 
 function Wordmark({ home = false }: { home?: boolean }) {
   const label = "Perene Produção de Mudas, início";
-  const mark = (
-    <>
-      <span className="brand-mark" aria-hidden="true" />
-      <span className="brand-type">perene<small>PRODUÇÃO DE MUDAS</small></span>
-    </>
-  );
+  const mark = <Image src="/assets/logo-perene.png" width={760} height={181} alt="" loading="eager" />;
 
   return home ? (
     <a className="wordmark" href="#inicio" aria-label={label}>{mark}</a>

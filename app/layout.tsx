@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Perene Produção de Mudas | Seu plantio começa aqui",
   description: "Conheça a Perene, viveiro de mudas de açaí, cacau e espécies nativas com assistência técnica e entrega agendada no Pará.",
   robots: { index: false, follow: false },
-  icons: { icon: "/assets/favicon.png" },
+  icons: { icon: "/assets/icone-perene.png" },
 };
 
 export const viewport: Viewport = { themeColor: "#053830" };

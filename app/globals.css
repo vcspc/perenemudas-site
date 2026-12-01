@@ -166,13 +166,11 @@ h3 { font-size: clamp(1.25rem, 2.1vw, 1.55rem); line-height: 1.25; letter-spacin
 
 .about { background: var(--paper); }
 .about-layout, .support-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 106px); align-items: center; }
-.about-figure { position: relative; padding-bottom: 26px; }
-.about-figure > img { width: 100%; height: auto; aspect-ratio: 1.12; border-radius: 8px; }
+.about-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 8px; background: var(--deep); }
 .coverage {
-  position: absolute;
-  bottom: 0;
-  left: -17px;
   display: flex;
+  width: fit-content;
+  margin-top: .85rem;
   align-items: center;
   gap: .85rem;
   padding: .8rem 1.15rem;
@@ -307,8 +305,6 @@ h3 { font-size: clamp(1.25rem, 2.1vw, 1.55rem); line-height: 1.25; letter-spacin
   .strip-inner a { min-height: 60px; font-size: 1rem; }
   .about-layout, .support-layout { grid-template-columns: 1fr; gap: 35px; }
   .about-copy { grid-row: 1; }
-  .about-figure > img { aspect-ratio: 1.4; }
-  .coverage { left: 0; }
   .catalog-grid, .blog-grid { gap: 14px; }
   .plant-info, .post-info { padding: .95rem; }
   .blog-heading { flex-wrap: wrap; }

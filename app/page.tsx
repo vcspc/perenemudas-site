@@ -72,12 +72,19 @@ export default function HomePage() {
           <div className="wrap">
             <div className="about-layout">
               <figure className="about-figure">
-                <Image
-                  src="/assets/viveiro.webp"
-                  width={1200}
-                  height={900}
-                  alt="Fileiras de mudas cultivadas sob a tela de sombreamento de um viveiro"
-                />
+                <video
+                  className="about-video"
+                  width={640}
+                  height={360}
+                  controls
+                  playsInline
+                  preload="none"
+                  poster="/assets/perene-institucional-capa.webp"
+                  aria-label="Vídeo institucional da Perene"
+                >
+                  <source src="/assets/perene-institucional.mp4" type="video/mp4" />
+                  <a href="/assets/perene-institucional.mp4">Abrir o vídeo institucional</a>
+                </video>
                 <figcaption className="coverage">
                   <Icon name="pin" />
                   <span><strong>Mais de 20 municípios</strong><small>Atuação no Pará, em expansão para o Amapá</small></span>
